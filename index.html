@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Welcome to Shanghai</title>
+    <link href="styles.css" rel="stylesheet" />
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="topbar">
+      <section id="top"></section>
+      <p>Leo Huang</p>
+    </header>
+
+    <header class="masthead">
+      <h1>Shanghai</h1>
+        <ul class="nav">
+          <li><button class="tab-btn" data-target="landmarks">Landmarks</button></li>
+          <li><button class="tab-btn" data-target="food">Gastronomy</button></li>
+          <li><button class="tab-btn" data-target="things">Things to Do</button></li>
+        </ul>
+    </header>
+
+    <main class="content">
+      <div class="rail">
+        <figure>
+          <img
+            src="https://i0.wp.com/www.edwud.com/wp-content/uploads/2019/06/shanghai-skyline-at-night.jpg?fit=2000%2C1125&ssl=1"
+            alt="Shanghai skyline at night with the Bund and Pudong lit up" />
+          <figcaption>Pudong at Night</figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="https://a.travel-assets.com/findyours-php/viewfinder/images/res70/547000/547268-shanghai.jpg"
+            alt="A busy day on Nanjing Road with people in Shanghai" />
+          <figcaption>Nanjing Road</figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="https://www.bulgarihotels.com/.imaging/bhr-wide-big-jpg/dam/arteit/66659---the-garden-of-good-fortune%2C-thanks-to-a-dr/format-2560x1600-66659/jcr%3Acontent"
+            alt="Inside of Yu Garden with pavilion and water" />
+          <figcaption>Yu Garden</figcaption>
+        </figure>
+      </div>
+
+      <section class="panels">
+        <section id="intro">
+          <h2 id="intro-title">Welcome to My Hometown</h2>
+          <p>
+            Shanghai sits at the mouth of the Yangtze River and has grown from
+            a modest fishing town to a global hub of finance and culture. The
+            contrast between the historic <a href="https://en.wikipedia.org/wiki/The_Bund" target="_blank" rel="noopener">Bund</a>
+            and the futuristic skyline of Pudong captures the city’s spirit: a modern metropolis with an incredible past.
+          </p>
+          <p>
+            Beyond the towering skyscrapers, Shanghai is a city of neighborhoods: historical town
+            houses tucked behind tree-lined streets, the most coffee shops in the world (9,553), and
+            parks filled with morning tai chi. Public transit makes it easy to
+            explore - try Line 2 to cross the Huangpu River in minutes. Check the city's
+            <a href="https://exploreshanghai.com/metro/" target="_blank" rel="noopener">Metro map</a>
+            before you go.
+          </p>
+          <p>
+            As a proud Shanghainese, this page highlights my favorite places, foods, and activities.
+            If you plan a visit, see the official
+            <a href="https://www.meet-in-shanghai.net/" target="_blank" rel="noopener">Shanghai Tourism</a>
+            site for current hours and events.
+          </p>
+        </section>
+
+        <section id="landmarks" class="tab-panel" hidden>
+          <h2 id="landmarks-title">Landmarks</h2>
+
+          <p>
+            A city that perfectly blends modernity with history, Shanghai's landmarks range from ancient
+            places of attractions to mind-blowing structures constructed with technology. Here is a list
+            of a few of the many wonders that Shanghai beholds.
+          </p>
+
+          <ol>
+            <li><strong>The Bund (Waitan)</strong> — colonial-era waterfront promenade.</li>
+            <li><strong>Yu Garden</strong> — classical Ming-style garden and bazaar.</li>
+            <li><strong>Shanghai Tower</strong> — China’s tallest building; great place to see the skyline.</li>
+            <li><strong>Jing’an Temple</strong> — golden roofs and shopping district in the middle of the city.</li>
+            <li><strong>Oriental Pearl Tower</strong> — iconic TV tower with a glass floor.</li>
+          </ol>
+
+          <table>
+            <caption>Quick Reference</caption>
+            <thead>
+              <tr>
+                <th scope="col">Place</th>
+                <th scope="col">Neighborhood</th>
+                <th scope="col">Good time to visit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>The Bund</td>
+                <td>Huangpu</td>
+                <td>Sunset &amp; night</td>
+              </tr>
+              <tr>
+                <td>Yu Garden</td>
+                <td>Old City</td>
+                <td>Weekdays, early</td>
+              </tr>
+              <tr>
+                <td>Shanghai Tower</td>
+                <td>Pudong (Lujiazui)</td>
+                <td>Night</td>
+              </tr>
+              <tr>
+                <td>Jing'an Temple</td>
+                <td>Jing'an</td>
+                <td>Afternoon</td>
+              </tr>
+              <tr>
+                <td>Oriental Pearl Tower</td>
+                <td>Pudong (Lujiazui)</td>
+                <td>Morning (shorter lines)</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="food" class="tab-panel" hidden>
+          <h2 id="food-title">Gastronomy</h2>
+          <p>
+            Shanghai cuisine favors strong seasoning, freshness of ingredients, and a touch
+            of sweetness. Delicacies and seafood shine, but don’t skip the
+            breakfasts either — soy milk, youtiao, and sesame buns.
+          </p>
+
+          <ul>
+            <li><em>Xiaolongbao</em> — soup dumplings with rich pork broth.</li>
+            <li><em>Shengjianbao</em> — pan-fried buns with a crispy bottom.</li>
+            <li><em>Congyoubing</em> — fried pancakes made with scallions, giving it a fragrant, savory flavor.</li>
+          </ul>
+
+          <table>
+            <caption>Signature Dishes</caption>
+            <thead>
+              <tr>
+                <th scope="col">Dish</th>
+                <th scope="col">Main Ingredient</th>
+                <th scope="col">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Babaoya</td>
+                <td>Duck, glutinous rice, chestnuts, lotus seeds</td>
+                <td>"Eight Treasure Duck", stuffed with sweet & savory ingredients</td>
+              </tr>
+              <tr>
+                <td>Youbaoxia</td>
+                <td>Shrimp</td>
+                <td>Lightly fried in oil and soy sauce until the shells turn crisp</td>
+              </tr>
+              <tr>
+                <td>Hongshaorou</td>
+                <td>Pork</td>
+                <td>Braised pork belly in caramelized soy sauce</td>
+              </tr>
+              <tr>
+                <td>Congyoubanmian</td>
+                <td>Wheat noodles, scallion oil, soy sauce</td>
+                <td>Simple noodles tossed in fragrant scallion-infused oil and soy sauce</td>
+              </tr>
+              <tr>
+                <td>Tangyuan</td>
+                <td>Glutinous rice flour, sesame or peanut paste</td>
+                <td>Soft, sweet dumplings in syrup; symbol of reunion</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="things" class="tab-panel" hidden>
+          <h2 id="things-title">Things to Do</h2>
+          <p>
+            Walk through the French Concession, take a night cruise on the Huangpu,
+            browse bookstores on Fuzhou Road, or relax in Century Park. Art
+            lovers and museum goers should check out Shanghai Museum and West Bund Museum.
+            Don't forget to go to Laofandian for the most authentic Shanghainese food.
+          </p>
+
+          <form id="story-form">
+            <h3 id="form-title">Share Your Shanghai Story</h3>
+            <p class="hint">Tell me about your experience in the city.</p>
+
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required/>
+
+            <label for="favorite">Favorite Shanghainese food</label>
+            <select id="favorite" name="favorite" required>
+              <option value="">Select one</option>
+              <option value="xiaolongbao">Xiaolongbao</option>
+              <option value="shengjianbao">Shengjianbao</option>
+              <option value="congyoubin">Congyoubin</option>
+              <option value="babaoya">Babaoya</option>
+              <option value="youbaoxia">Youbaoxia</option>
+              <option value="hongshaorou">Hongshaorou</option>
+              <option value="congyoubanmian">Congyoubanmian</option>
+              <option value="tangyuan">Tangyuan</option>
+            </select>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Your note..."></textarea>
+
+            <button type="submit">Send</button>
+            <p id="form-feedback" role="status"></p>
+          </form>
+        </section>
+      </section>
+    </main>
+
+  <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Leo Huang · <a href="#top">Back to top</a></p>
+  </footer>
+</body>
+</html>
